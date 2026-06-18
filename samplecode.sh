@@ -1,1 +1,1 @@
-Welcome to demo project and get started
+Welcome to first project and get started
